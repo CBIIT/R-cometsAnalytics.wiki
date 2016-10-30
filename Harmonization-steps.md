@@ -1,0 +1,2 @@
+Mastermetid is compiled from uid.xls to provide an easy look-up tabel for all metabolite_ids provided by the COMETS cohorts.
+![Schema of mastermetid file](https://github.com/CBIIT/R-cometsAnalytics/blob/master/inst/imgs/mastermetid.png)
