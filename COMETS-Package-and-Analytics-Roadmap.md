@@ -2,3 +2,16 @@
 |------|----------------|--------------------|
 | 11/15/2016 | Version 0.8005 Linear models, Harmonization by hmdb, chemical id and comp_id and Pathway | Version 1.1  User registration, Cohort source, user defined metabolite list |  
 | 11/29/2016 | Version 0.8006 switch to excel output so one download instead of multiple csv | Version 1.2 excel download, harmonize button ,  input file builder pathway clusters and toggle for estimates (corr or beta) |  
+
+
+Wish List
+1. Harmonization of unidentified metabolites
+2. Catalog sample prep for all cohorts to include
+** storage of samples
+** extraction method
+** separation technique uses
+** quantitation technique used
+3. Add pathway analysis (Refute uses Reactome and SMPDB pathways (from HMDB).  Focus is on humans)
+4. Imputation of missing values
+5. Harmonization only tool
+6. Normalization options
