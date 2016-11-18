@@ -5,13 +5,18 @@
 
 
 Wish List
+
 1. Harmonization of unidentified metabolites
+
 2. Catalog sample prep for all cohorts to include
 ** storage of samples
 ** extraction method
 ** separation technique uses
 ** quantitation technique used
+
 3. Add pathway analysis (Refute uses Reactome and SMPDB pathways (from HMDB).  Focus is on humans)
+
 4. Imputation of missing values
+
 5. Harmonization only tool
 6. Normalization options
