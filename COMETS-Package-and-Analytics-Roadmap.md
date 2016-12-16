@@ -1,7 +1,7 @@
 | Date | COMETS Package | COMETS Analytics |
 |------|----------------|--------------------|
-| 12/5/2016 | Version 0.8005 <br> * Linear models <br> * Harmonization by hmdb, chemical id and comp_id and Pathway | Version 1.1  <br> * User registration<br> * Cohort source <br> * metabolite list tagging <br> * expose UID file|  
-| 1/6/2016 | Version 0.8006 <br> * switch to excel output so one download instead of multiple csv <br> * output summary statistics  | Version 1.2 <br> * excel download<br> * harmonize button<br>  * input file builder <br>* pathway clusters <br> * toggle for estimates (corr or beta) |  
+| 12/19/2016 | Version 0.8005 <br> * Processing time <br> * Metabolite pathway <br> * cohort list  | Version 1.1  <br> * User registration<br> * Cohort source <br> * metabolite list tagging <br> * expose metabolite master file|  
+| 1/6/2016 | Version 0.8006 <br> * Linear models <br> * Harmonization by hmdb, chemical id and comp_id and Pathway * switch to excel output so one download instead of multiple csv <br> * output summary statistics  | Version 1.2 <br> * excel download<br> * harmonize button<br>  * input file builder <br>* pathway clusters <br> * toggle for estimates (corr or beta) |  
 | TBD | Version 0.8007 <br> * stratified analysis <br> * output summary statistics  | Version 1.3 <br> * add strata to interactive mode or filter   |  
 
 
