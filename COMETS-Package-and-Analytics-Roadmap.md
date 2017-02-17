@@ -1,8 +1,9 @@
 | Date | COMETS Package | COMETS Analytics |
 |------|----------------|--------------------|
-| 12/19/2016 | Version 0.8005 <br> * Processing time <br> * Metabolite pathway <br> * cohort list  | Version 1.1  <br> * User registration<br> * Cohort source <br> * metabolite list tagging <br> * expose metabolite master file|  
-| 1/6/2016 | Version 0.8006 <br> * Linear models <br> * Harmonization by hmdb, chemical id and comp_id <br> * switch to excel output so one download instead of multiple csv <br> * output summary statistics <br> * input builder <br> * stratified analysis <br>  | Version 1.2 <br> * excel download<br> * harmonize button<br>  * input file builder <br>* pathway clusters <br> * toggle for estimates (corr or beta) |  
-| TBD | Version 0.8007 <br> * Master metabolite look-up page  | Version 1.3 <br> * add strata to interactive mode or filter   |  
+| Jan 2016 | Version 0.8005 <br> * Processing time <br> * Metabolite pathway <br> * cohort list  | Version 1.1  <br> * User registration<br> * Cohort source <br> * metabolite list tagging <br> * expose metabolite master file|  
+| Feb 2016 | Version 0.8006 |  * output summary statistics <br> * input builder <br> * stratified analysis | Version 1.2 * batch processing <br> * strata input <br> heatmap by strata |
+| Mar 2016 | Version 0.8007 <br> * Linear models <br> * Harmonization by hmdb, chemical id and comp_id <br> * switch to excel output so one download instead of multiple csv   | Version 1.3 <br> * excel download<br> * harmonize button<br>  * input file builder <br>* pathway clusters <br> * toggle for estimates (corr or beta) |  
+| TBD | Version 0.8008 <br> * Master metabolite look-up page  | Version 1.4 <br> * add strata to interactive mode or filter   |  
 
 
 Wish List
