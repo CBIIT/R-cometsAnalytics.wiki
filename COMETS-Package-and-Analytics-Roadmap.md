@@ -2,8 +2,8 @@
 |------|----------------|--------------------|
 | Jan 2016 | Version 0.8005 <br> * Processing time <br> * Metabolite pathway <br> * cohort list  | Version 1.1  <br> * User registration<br> * Cohort source <br> * metabolite list tagging <br> * expose metabolite master file|  
 | Feb 2016 | Version 0.8006 <br> * output summary statistics <br> * input builder <br> * stratified analysis | Version 1.2 <br> * batch processing <br> * strata input <br> heatmap by strata |
-| Nov 2017 | Version 0.8007 <br> * Linear models <br> * Harmonization by hmdb, chemical id and comp_id <br> * switch to excel output so one download instead of multiple csv   | Version 1.2 <br> * excel download<br> * harmonize button<br>  * input file builder <br>* pathway clusters <br> * toggle for estimates (corr or beta) |  
-| Dec 2017 | Version 0.8008 <br> * Master metabolite look-up page <br> * Enrichment analysis <br> * Descriptive statistics for all covariates used in models <br> * LM finalization |  Version 1.3 <br> * fix strata in interactive mode or filter heatmap   |  
+| Nov 2017 | Version 0.8007 <br> * Linear models <br> * Harmonization by hmdb, chemical id and comp_id <br> * switch to excel output so one download instead of multiple csv   | Version 1.2 <br> * super batch <br>  * input file builder   |  
+| Dec 2017 | Version 0.8008 <br> * Master metabolite look-up page <br> * Enrichment analysis <br> * Descriptive statistics for all covariates used in models <br> * LM finalization |  Version 1.3 <br> * fix strata in interactive mode or filter heatmap  <br> * toggle for estimates (corr or beta) |  
 
 
 Wish List
