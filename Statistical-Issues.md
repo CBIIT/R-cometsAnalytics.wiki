@@ -1,4 +1,4 @@
-In going through the analyses of metabolites for each cohort and meta-analyses, we encounter some statistical issues. On this page, we try to describe these and how the app handles them.
+In going through the analyses of metabolites for each cohort and meta-analyses, we encounter some statistical issues. On this page, we try to describe these and how the app handles them after consultation and consensus with statistical work group.
 
 # Cohort-specific analyses
 1. Singularity
