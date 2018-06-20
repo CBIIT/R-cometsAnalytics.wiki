@@ -1,0 +1,10 @@
+In going through the analyses of metabolites for each cohort and meta-analyses, we encounter some statistical issues. On this page, we try to describe these and how the app handles them.
+
+# Cohort-specific analyses
+1. Singularity
+2. Multiple platforms, same metabolite on a participant
+3. Missing values
+4. Low variance metabolites
+
+
+# Meta-analyses
