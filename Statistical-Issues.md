@@ -3,8 +3,11 @@ In going through the analyses of metabolites for each cohort and meta-analyses, 
 # Cohort-specific analyses
 1. Singularity
 2. Multiple platforms, same metabolite on a participant
-3. Missing values
+3. Missing values and imputation strategy
 4. Low variance metabolites
+5. Scale of metabolite values
 
 
 # Meta-analyses
+1. Cohort effects
+2. 
