@@ -13,5 +13,6 @@ In going through the analyses of metabolites for each cohort and meta-analyses, 
 # Meta-analyses
 1. Cohort characteristics
 2. Tranformation of association to unify estimates (ie per sd) for all model types
+3. Multiplicity adjustment approach
 3. 
 
