@@ -6,6 +6,8 @@ In going through the analyses of metabolites for each cohort and meta-analyses, 
 3. Missing values and imputation strategy
 4. Low variance metabolites
 5. Scale of metabolite values across cohorts (ie transformations)
+6. Pooling several nested case control for the same cohort - cohort batch run
+7. 
 
 
 # Meta-analyses
