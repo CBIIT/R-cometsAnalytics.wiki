@@ -5,9 +5,11 @@ In going through the analyses of metabolites for each cohort and meta-analyses, 
 2. Multiple platforms, same metabolite on a participant
 3. Missing values and imputation strategy
 4. Low variance metabolites
-5. Scale of metabolite values
+5. Scale of metabolite values across cohorts (ie transformations)
 
 
 # Meta-analyses
-1. Cohort effects
-2. 
+1. Cohort characteristics
+2. Tranformation of association to unify estimates (ie per sd) for all model types
+3. 
+
